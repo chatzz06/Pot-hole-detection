@@ -251,31 +251,8 @@ http://127.0.0.1:5000/
 
 ---
 
-## 📸 9. Screenshots
 
-Screenshots can be added to demonstrate the application interface and detection results.
-
-Create a `screenshots` folder and add your actual project screenshots.
-
-Example:
-
-### Application Interface
-
-![Application Interface](screenshots/interface.png)
-
-### Pothole Detection Output
-
-![Pothole Detection Result](screenshots/detection-result.png)
-
-### Detection Example
-
-![Detection Example](screenshots/output.png)
-
-*Replace these example image paths with the actual screenshots available in your repository.*
-
----
-
-## 🌍 10. Real-World Applications
+## 🌍 9. Real-World Applications
 
 - **Smart Cities:** Automated road condition monitoring.
 - **Road Maintenance:** Helps identify damaged road sections.
@@ -286,7 +263,7 @@ Example:
 
 ---
 
-## 🚀 11. Future Enhancements
+## 🚀 10. Future Enhancements
 
 The project can be extended with additional features:
 
@@ -301,7 +278,7 @@ The project can be extended with additional features:
 
 ---
 
-## 🎓 12. Learning Outcomes
+## 🎓 11. Learning Outcomes
 
 Working on this project helped explore:
 
@@ -316,7 +293,7 @@ Working on this project helped explore:
 
 ---
 
-## 🔮 13. Conclusion
+## 🔮 12. Conclusion
 
 The **Pothole Detection System Using YOLO11** demonstrates how artificial intelligence and computer vision can be used to solve real-world road safety challenges.
 
@@ -326,7 +303,7 @@ With future improvements such as real-time detection, GPS tracking, and severity
 
 ---
 
-## 👨‍💻 14. Author
+## 👨‍💻 13. Author
 
 **Chaturya**
 
@@ -336,7 +313,7 @@ GitHub: [chatzz06](https://github.com/chatzz06)
 
 ---
 
-## ⭐ 15. Support
+## ⭐ 14. Support
 
 If you find this project useful or interesting, consider giving the repository a ⭐ on GitHub.
 
