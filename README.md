@@ -309,7 +309,9 @@ With future improvements such as real-time detection, GPS tracking, and severity
 
 B.Tech – Computer Science and Engineering (AI & ML)
 
-GitHub: [chatzz06](https://github.com/chatzz06)
+GitHub: [chatzz060]  
+
+https://github.com/chatzz06/Pot-hole-detection  (https://github.com/chatzz06)
 
 ---
 
